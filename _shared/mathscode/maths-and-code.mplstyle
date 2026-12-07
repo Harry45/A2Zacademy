@@ -1,5 +1,5 @@
-# Paper & Code figure style
-# Use in a notebook:  from papercode.plotting import use_style; use_style()
+# Maths & Code figure style
+# Use in a notebook:  from mathscode.plotting import use_style; use_style()
 
 # Publication text rendering (use_style() turns LaTeX off if it is not installed)
 text.usetex      : True

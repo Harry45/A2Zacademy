@@ -20,9 +20,9 @@ dist/
 **/notes/
 
 # Episodes: only code/ and presentation/ are shared (add one block per series)
-/Paper-and-Code/*/*
-!/Paper-and-Code/*/code/
-!/Paper-and-Code/*/presentation/
+/Maths-and-Code/*/*
+!/Maths-and-Code/*/code/
+!/Maths-and-Code/*/presentation/
 
 # Slidev components: only used by the slide sources, which are not shared
 /_shared/slidev/

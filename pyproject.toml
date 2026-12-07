@@ -14,12 +14,12 @@ dependencies = [
     "torch==2.15.*",
 ]
 
-# Install the shared code in _shared/papercode as the importable package `papercode`
+# Install the shared code in _shared/mathscode as the importable package `mathscode`
 # (editable: changes to the style or helpers apply without reinstalling).
 [build-system]
 requires = ["uv_build>=0.13.10,<0.14"]
 build-backend = "uv_build"
 
 [tool.uv.build-backend]
-module-name = "papercode"
+module-name = "mathscode"
 module-root = "_shared"

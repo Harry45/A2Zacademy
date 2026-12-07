@@ -4,7 +4,7 @@ Code and slides for my YouTube series. Each episode has its own folder, with Jup
 
 | Series | Episode | Topic |
 |:--|:--|:--|
-| Paper & Code | [01](Paper-and-Code/01-ODE-PDE-Solvers) | Neural networks as differential equation solvers, based on Lagaris, Likas & Fotiadis ([arXiv:physics/9705023](https://arxiv.org/abs/physics/9705023)) |
+| Maths & Code | [01](Maths-and-Code/01-ODE-PDE-Solvers) | Neural networks as differential equation solvers, based on Lagaris, Likas & Fotiadis ([arXiv:physics/9705023](https://arxiv.org/abs/physics/9705023)) |
 
 ## Running the notebooks
 
@@ -19,7 +19,7 @@ The figures use LaTeX for text when it is installed, and matplotlib's built-in r
 
 ## Shared code
 
-`_shared/papercode/` is a small package used by all episodes: the figure style and plotting helpers.
+`_shared/mathscode/` is a small package used by all episodes: the figure style and plotting helpers.
 
 ## License
 

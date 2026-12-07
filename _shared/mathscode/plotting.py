@@ -1,4 +1,4 @@
-"""Channel-wide colours and axis helpers for Paper & Code figures.
+"""Channel-wide colours and axis helpers for Maths & Code figures.
 
 Apply the style with use_style(), which uses LaTeX for text only when it is installed.
 """
@@ -17,7 +17,7 @@ def use_style():
     Text is rendered with LaTeX when a LaTeX installation is found, and with
     matplotlib's built-in maths renderer otherwise, so the notebooks run anywhere.
     """
-    plt.style.use("papercode.paper-and-code")
+    plt.style.use("mathscode.maths-and-code")
     if shutil.which("latex") is None:
         plt.rcParams["text.usetex"] = False
 
@@ -52,12 +52,12 @@ def shade_region(ax, x_start, x_end, label=None):
 # Sequential blue for surfaces: light sky to deep blue, matching the slides' blue (#0284c7).
 # Stops short of near-black so black mesh lines stay visible on the darkest parts.
 SURFACE_CMAP = LinearSegmentedColormap.from_list(
-    "papercode_blues", ["#e0f2fe", "#7dd3fc", "#0284c7", "#075985"])
+    "mathscode_blues", ["#e0f2fe", "#7dd3fc", "#0284c7", "#075985"])
 
 
 # Diverging red-white-blue for signed errors, white at zero.
 ERROR_CMAP = LinearSegmentedColormap.from_list(
-    "papercode_error", ["#b91c1c", "#fca5a5", "#f8fafc", "#7dd3fc", "#0369a1"])
+    "mathscode_error", ["#b91c1c", "#fca5a5", "#f8fafc", "#7dd3fc", "#0369a1"])
 
 
 def _draw_surface(ax, x, y, z, mesh_stride, cmap, vmin, vmax, zlim, title, zlabel, view, zoom, zticks=None):
