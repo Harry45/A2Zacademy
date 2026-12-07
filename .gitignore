@@ -14,3 +14,18 @@ dist/
 
 # macOS
 .DS_Store
+
+# Not shared: papers (link to arXiv instead) and personal notes
+**/paper/
+**/notes/
+
+# Episodes: only code/ and presentation/ are shared (add one block per series)
+/Paper-and-Code/*/*
+!/Paper-and-Code/*/code/
+!/Paper-and-Code/*/presentation/
+
+# Slidev components: only used by the slide sources, which are not shared
+/_shared/slidev/
+
+# MEGA sync client config (local only)
+.megaignore

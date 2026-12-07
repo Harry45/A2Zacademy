@@ -1,11 +1,11 @@
 # Paper & Code figure style
-# Use in a notebook:  plt.style.use("papercode.paper-and-code")
+# Use in a notebook:  from papercode.plotting import use_style; use_style()
 
-# Publication text rendering (needs a LaTeX install)
+# Publication text rendering (use_style() turns LaTeX off if it is not installed)
 text.usetex      : True
 font.family      : sans-serif
 font.serif       : Palatino
-font.size        : 20
+font.size        : 26
 
 # Figure
 figure.figsize   : 12, 8
