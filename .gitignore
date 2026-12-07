@@ -1,0 +1,16 @@
+# Python environment (rebuild with `uv sync`)
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Slidev
+node_modules/
+.slidev/
+dist/
+
+# Large media: recordings and exported videos/PDFs
+**/recordings/
+**/export/
+
+# macOS
+.DS_Store

@@ -1,0 +1,25 @@
+[project]
+name = "youtube"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "jupyterlab==4.6.*",
+    "matplotlib==3.11.*",
+    "nbclient>=0.11.0",
+    "nbformat>=5.11.1",
+    "numpy==2.5.*",
+    "pandas==3.1.*",
+    "scipy==1.18.*",
+    "torch==2.15.*",
+]
+
+# Install the shared code in _shared/papercode as the importable package `papercode`
+# (editable: changes to the style or helpers apply without reinstalling).
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "papercode"
+module-root = "_shared"

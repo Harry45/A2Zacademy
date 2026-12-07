@@ -1,0 +1,32 @@
+# Paper & Code figure style
+# Use in a notebook:  plt.style.use("papercode.paper-and-code")
+
+# Publication text rendering (needs a LaTeX install)
+text.usetex      : True
+font.family      : sans-serif
+font.serif       : Palatino
+font.size        : 20
+
+# Figure
+figure.figsize   : 12, 8
+savefig.dpi      : 200
+
+# Axes: no top/right spines, grey frame, grid behind the data
+axes.spines.top    : False
+axes.spines.right  : False
+axes.edgecolor     : 888888
+axes.axisbelow     : True
+axes.grid          : True
+axes.grid.which    : both
+
+# Grid (minor lines are restyled lighter in code; rcParams has one grid colour)
+grid.color       : d9d9d9
+grid.linewidth   : 1.0
+
+# Minor ticks on, so there are minor gridlines
+xtick.minor.visible : True
+ytick.minor.visible : True
+
+# Lines and legend
+lines.linewidth  : 2.5
+legend.frameon   : False
