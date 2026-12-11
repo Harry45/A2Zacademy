@@ -27,5 +27,8 @@ dist/
 # Slidev components: only used by the slide sources, which are not shared
 /_shared/slidev/
 
+# Personal recording and export helper scripts
+/_shared/scripts/
+
 # MEGA sync client config (local only)
 .megaignore

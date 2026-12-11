@@ -84,7 +84,7 @@ def _draw_surface(ax, x, y, z, mesh_stride, cmap, vmin, vmax, zlim, title, zlabe
 
 
 def plot_surfaces(x, y, surfaces, mesh_stride, error=None, view=(25, -55), zlim=None, zoom=1.0,
-                  zlabel=r"$\Psi$"):
+                  zlabel=r"$\Phi$"):
     """3D surfaces side by side on one shared colour scale, optionally followed by an error panel.
 
     x, y        : 2D grids (as from np.meshgrid)
@@ -114,6 +114,6 @@ def plot_surfaces(x, y, surfaces, mesh_stride, error=None, view=(25, -55), zlim=
         limit = np.ceil(np.abs(scaled).max())   # whole number, so the z ticks are round
         ax = fig.add_subplot(1, n_panels, n_panels, projection="3d")
         _draw_surface(ax, x, y, scaled, mesh_stride, ERROR_CMAP, -limit, limit, (-limit, limit),
-                      rf"error $\Psi_t - \Psi$ ($\times 10^{{{exponent}}}$)", r"$\Delta\Psi$", view, zoom,
+                      rf"error $\Phi_t - \Phi$ ($\times 10^{{{exponent}}}$)", r"$\Delta\Phi$", view, zoom,
                       zticks=np.linspace(-limit, limit, 5))
     return fig
