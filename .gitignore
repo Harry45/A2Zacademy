@@ -1,34 +1,19 @@
-# Python environment (rebuild with `uv sync`)
+# Shared with readers: each episode's notebooks (code/) and slides PDF (presentation/),
+# plus the mathscode package the notebooks import (_shared/). Everything else is private:
+# an episode's studio/ (slides, script, paper, recordings) and animation/, and the
+# production toolkit in _studio/. New series and episodes need no new lines here.
+/*/[0-9]*/*
+!/*/[0-9]*/code/
+!/*/[0-9]*/presentation/
+/_studio/
+/CLAUDE.md
+
+# Generated / local
 .venv/
 __pycache__/
 .ipynb_checkpoints/
-
-# Slidev
 node_modules/
 .slidev/
-dist/
-
-# Large media: recordings and exported videos/PDFs
-**/recordings/
-**/export/
-
-# macOS
+media/
 .DS_Store
-
-# Not shared: papers (link to arXiv instead) and personal notes
-**/paper/
-**/notes/
-
-# Episodes: only code/ and presentation/ are shared (add one block per series)
-/Maths-and-Code/*/*
-!/Maths-and-Code/*/code/
-!/Maths-and-Code/*/presentation/
-
-# Slidev components: only used by the slide sources, which are not shared
-/_shared/slidev/
-
-# Personal recording and export helper scripts
-/_shared/scripts/
-
-# MEGA sync client config (local only)
 .megaignore
