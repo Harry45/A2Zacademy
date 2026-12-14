@@ -4,7 +4,7 @@ Code and slides for my YouTube series. Each episode has its own folder, with Jup
 
 | Series | Episode | Topic |
 |:--|:--|:--|
-| Maths & Code | [01](Maths-and-Code/01-ODE-PDE-Solvers) | Neural networks as differential equation solvers, based on Lagaris, Likas & Fotiadis ([arXiv:physics/9705023](https://arxiv.org/abs/physics/9705023)) |
+| AI for Science | [01](AI-for-Science/01-ODE-PDE-Solvers) | Neural networks as differential equation solvers, based on Lagaris, Likas & Fotiadis ([arXiv:physics/9705023](https://arxiv.org/abs/physics/9705023)) |
 
 ## Running the notebooks
 
